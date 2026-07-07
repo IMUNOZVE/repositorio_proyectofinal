@@ -1,0 +1,37 @@
+{
+  "bank_shape_raw": [
+    43000,
+    24
+  ],
+  "customers_shape_raw": [
+    43170,
+    8
+  ],
+  "base_shape": [
+    43000,
+    61
+  ],
+  "panel_shape": [
+    258000,
+    32
+  ],
+  "conversion_rate": 0.11265116279069767,
+  "subscribers": 4844,
+  "records": 43000,
+  "missing_raw": {
+    "euribor3m": 9256,
+    "default": 8981,
+    "age": 5120,
+    "education": 1807,
+    "loan": 1026,
+    "housing": 1026,
+    "cons.price.idx": 471,
+    "job": 345,
+    "date": 248,
+    "marital": 85,
+    "Unnamed: 0": 0,
+    "contact": 0
+  },
+  "duplicates_bank": 0,
+  "duplicates_final": 0
+}
